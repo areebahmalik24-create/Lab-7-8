@@ -1,6 +1,5 @@
 // Lab 7 & 8: Campus Cafe page (index.html).
-// I used ChatGPT to help write and understand the code
-// and check the lab requirements.
+// I used AI for coding assistance to clarify concepts and making sure I followed the lab instructions.
 
 // PART B: CHANGE THE PAGE
 
