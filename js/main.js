@@ -81,9 +81,9 @@ const savedCount = document.querySelector("#savedCount");
 let saved = 0;
 
 tourList.addEventListener("click", function (event) {
-  const button = event.target;
+  const button = event.target.closest(".save-btn");
 
-  if (button.classList.contains("save-btn")) {
+if (button) {
     button.classList.toggle("is-saved");
 
     if (button.classList.contains("is-saved")) {
